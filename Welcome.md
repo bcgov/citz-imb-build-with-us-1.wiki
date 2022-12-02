@@ -1,4 +1,4 @@
-# Welcome to the citz-imb-build-with-us-1 wiki!
+# Welcome to the CITZ IMB _Build With Us_ wiki!
 This repository is home to all of the build with us hack-a-thon projects.
 
 We welcome everyone and we invite you to join us on our hack-a-thon days! These days are meant to bring BC Public Service workers together to build quick projects.
