@@ -1,3 +1,6 @@
+# Adding the Git Commit Message Template
+`git config commit.template path/to/.git/COMMIT_MESSAGE_TEMPLATE.md`
+
 # Our Git Strategy
 ```mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'base' } }%%
