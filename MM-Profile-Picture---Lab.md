@@ -11,7 +11,7 @@
 
 2) In `matchmaking/frontend/src/main.tsx`, add a route for Profile with path `/profile`.
 
-3) In Profile page, create a "Change Profile Picture" button that will open a [model](https://mui.com/material-ui/react-modal/) and allow the user to upload a profile picture.  
+3) In Profile page, create a "Change Profile Picture" button that will open a [modal](https://mui.com/material-ui/react-modal/) and allow the user to upload a profile picture.  
 Use the following as starting code and modify it to look pretty.  
 **Note**: Only png, jpeg, and jpg files will be accepted.
 
