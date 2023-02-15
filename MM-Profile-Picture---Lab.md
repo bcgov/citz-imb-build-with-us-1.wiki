@@ -54,16 +54,8 @@ const ImageForm = () => {
 };
 ```
 
-4) Create an endpoint to return the user's profile picture. Profile pictures are stored in `matchmaking/backend/images` and are prefixed with the user's guid. Remember to handle the case where the user has not set a profile picture.  
+4) Complete the `get_profile_pic` endpoint to return the user's profile picture. The controller exists but is not tested and the endpoint is missing a route.  
 You can use the following as a guide, but it is not a full example.
-
-``` JavaScript
-const path = require('path');
-
-app.get('/image', (req, res) => {
-  res.sendFile(path.join(__dirname, 'images/example.jpg'));
-});
-```
 
 5) In `matchmaking/frontend/src/layout/Header.tsx`, add an [avatar](https://mui.com/material-ui/react-avatar/) next to the user's name. Make a request to the api to get the user's profile picture to display.  
 The following code may help you, but it will require some changes, including the correct api endpoint, and to make use of the avatar component.
