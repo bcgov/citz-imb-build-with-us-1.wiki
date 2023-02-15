@@ -91,7 +91,7 @@ const ImageDisplay = () => {
 ***
 
 
-[BONUS]: Ask the user if they would like to add a profile picture when they log in for the first time. Use a model. You may need to modify parts of the backend as well.
+**[BONUS]**: Ask the user if they would like to add a profile picture when they log in for the first time. Use a model. You may need to modify parts of the backend as well.
 
 _Hint:_ The activate endpoint in auth controller is where a user is "activated" when they first sign in.
 
