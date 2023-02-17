@@ -20,12 +20,12 @@ Outcome: prototypes of screens for “My Discovery” page - main page, further 
 
   _Sharing_
 
-2. Wireframe Sketch _(Component cards, paper, pen, post-its)_
+2. Wireframe Sketch _(component cards, paper, pen, post-its)_
   - Use component cards to try different layouts
   - Sketch layout and low-fi wireframes with paper and pen
 
   _Sharing_
 
-3. High Fidelity Prototype _(Projector)
+3. High Fidelity Prototype _(projector, screen)
   - Design the final design on Figma - Designers demonstrate how to use Figma and design components
   - Create prototypes - Designers demonstrate how to connect each component and screens
