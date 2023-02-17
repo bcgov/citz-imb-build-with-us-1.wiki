@@ -8,11 +8,18 @@ Outcome: prototypes of screens for “My Discovery” page - main page, further 
 
 # Steps
 * Brainstorming
-   - What is the purpose of My Discovery?
+  - What is the purpose of My Discovery?
   - How to decide which people user has found
-How to show their profiles
-How many people to show in each screen
-Layout of the screen
-Features needed in the screen
-How to send invites/connect/send messages
-How to show people (how to sort people? By team, job title, etc)  how to help newcomers learn branch org?
+  - How to show their profiles
+  - How many people to show in each screen
+  - Layout of the screen
+  - Features needed in the screen
+  - How to send invites/connect/send messages
+  - How to show people (how to sort people? By team, job title, etc)
+  - How to help newcomers learn branch org
+
+_Sharing_
+
+* Wireframe sketch
+  - Use component cards to try different layouts
+  - Sketch layout and low-fi wireframes with paper and pen
