@@ -37,7 +37,7 @@ Outcome: prototypes of screens for “My Discovery” page - main page, further 
 
 Develop user flows on IMB Campus
  
-'how do I go back to the game or the map?'
-'Does system save the progress while I'm exploring or not?' 
-'what happen when I discover them all?' 
-''can I still play the game?'
+- 'how do I go back to the game or the map?'
+- 'Does system save the progress while I'm exploring or not?' 
+- 'what happen when I discover them all?' 
+- 'can I still play the game?'
