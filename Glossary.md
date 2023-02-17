@@ -13,7 +13,7 @@ The project will be developing a RESTful API. In order for the frontend applicat
 - PUT -> Update (crUd)
 - DELETE -> Delete (cruD)
 
-![image](https://user-images.githubusercontent.com/29988052/219727663-cace23a8-90ad-481b-8c5f-640db4638828.png)
+<img src="https://user-images.githubusercontent.com/29988052/219727663-cace23a8-90ad-481b-8c5f-640db4638828.png"  width="60%" height="30%">
 
 ### Example API Endpoint
 ``` js
@@ -26,7 +26,7 @@ app.get("/animals", (req, res) => {
 
 # Frontend
 
-The IMB Campus application is using the [React JS](https://reactjs.org/) to develop the frontend pages and components used to produce functionality for users.
+The IMB Campus application is using the [React JS](https://reactjs.org/) library to develop the frontend pages and components used to produce functionality for users.
 
 The current design pattern used is a [Component based architecture](https://www.mendix.com/blog/what-is-component-based-architecture/).
 
@@ -42,6 +42,15 @@ This design pattern enforces the following development features:
 
 5. **Independence** - Components have minimal dependencies on other components and can operate in different environments and contexts.
 
+### Example React Component
+
+``` js
+
+const Example = (props) => {
+   return <div>Hello!</div>;
+}
+
+```
 
 # Postgres Database
 
