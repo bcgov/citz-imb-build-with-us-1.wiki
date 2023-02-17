@@ -38,6 +38,10 @@ This design pattern enforces the following development features:
 
 The API and Frontend utilize a [Postgres](https://www.postgresql.org/about/) container to store data related to the IMB Campus application. 
 
+The version of Postgres used for developer workstations is the 14.5 implementation.
+
+The version Postgres used in Openshift is 10.23. The team is working on making the versions match!
+
 # Cloud Architecture Diagram
 
 The current architecture of the IMB Campus application is straight forward.
