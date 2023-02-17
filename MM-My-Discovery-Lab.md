@@ -7,7 +7,7 @@ To build “My Discovery” page of IMB Campus; how to show the people I have fo
 Outcome: prototypes of screens for “My Discovery” page - main page, further details of each person, etc
 
 # Steps
-* Brainstorming
+1. Brainstorming
   - What is the purpose of My Discovery?
   - How to decide which people user has found
   - How to show their profiles
@@ -18,8 +18,8 @@ Outcome: prototypes of screens for “My Discovery” page - main page, further 
   - How to show people (how to sort people? By team, job title, etc)
   - How to help newcomers learn branch org
 
-_Sharing_
+  _Sharing_
 
-* Wireframe sketch
+2. Wireframe sketch
   - Use component cards to try different layouts
   - Sketch layout and low-fi wireframes with paper and pen
