@@ -26,7 +26,7 @@ Outcome: prototypes of screens for “My Discovery” page - main page, further 
 
   _Sharing_
 
-**3. High Fidelity Prototype** _(projector, screen)
+**3. High Fidelity Prototype** _(projector, screen)_
   - Design the final design on Figma - Designers demonstrate how to use Figma and design components
   - Create prototypes - Designers demonstrate how to connect each component and screens
 
