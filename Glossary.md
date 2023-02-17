@@ -38,3 +38,11 @@ This design pattern enforces the following development features:
 
 # Cloud Architecture Diagram
 
+The current architecture of the IMB Campus application is straight forward.
+
+![image](https://user-images.githubusercontent.com/29988052/219780373-9ec862b6-2fae-497d-adfd-551ffd81ae65.png)
+
+All application components/containers live within the ec1236 dev namespace in the [Openshift Silver Cluster](console.apps.silver.devops.gov.bc.ca). If you would like to gain access to this namespace, please contact adam.kroon@gov.bc.ca .
+
+There are currently no external service integrations required for this application.
+
