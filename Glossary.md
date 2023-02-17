@@ -17,7 +17,7 @@ The project will be developing a RESTful API. In order for the frontend applicat
 
 # Frontend
 
-The Match Making App is using the [React JS](https://reactjs.org/) to develop the frontend pages and components used to produce functionality for users.
+The IMB Campus application is using the [React JS](https://reactjs.org/) to develop the frontend pages and components used to produce functionality for users.
 
 The current design pattern used is a [Component based architecture](https://www.mendix.com/blog/what-is-component-based-architecture/).
 
@@ -35,6 +35,8 @@ This design pattern enforces the following development features:
 
 
 # Postgres Database
+
+The API and Frontend utilize a [Postgres](https://www.postgresql.org/about/) container to store data related to the IMB Campus application. 
 
 # Cloud Architecture Diagram
 
