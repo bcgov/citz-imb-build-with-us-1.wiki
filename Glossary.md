@@ -17,26 +17,21 @@ The project will be developing a RESTful API. In order for the frontend applicat
 
 # Frontend
 
-The Match Making App is using the [React JS](https://reactjs.org/) to develop the frontend application.
+The Match Making App is using the [React JS](https://reactjs.org/) to develop the frontend pages and components used to produce functionality for users.
 
 The current design pattern used is a [Component based architecture](https://www.mendix.com/blog/what-is-component-based-architecture/).
 
 This design pattern enforces the following development features:
 
-1. **Reusability** 
-> Components are designed to plug into a variety of applications without the need for modification or special accommodations.
+1. **Reusability** - Components are designed to plug into a variety of applications without the need for modification or special accommodations.
 
-2. **Extensibility**
-> A component can be combined with others to create new behaviours.
+2. **Extensibility** - A component can be combined with others to create new behaviours.
 
-3. **Replaceability**
-> Components with similar functionality can be swapped.
+3. **Replaceability** - Components with similar functionality can be swapped.
 
-4. **Encapsulation**
-> Components are self-contained and expose functionality through interfaces while hiding the details of internal processes.
+4. **Encapsulation** - Components are self-contained and expose functionality through interfaces while hiding the details of internal processes.
 
-5. **Independence**
-> Components have minimal dependencies on other components and can operate in different environments and contexts.
+5. **Independence** - Components have minimal dependencies on other components and can operate in different environments and contexts.
 
 
 # Postgres Database
