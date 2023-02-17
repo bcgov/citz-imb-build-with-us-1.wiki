@@ -8,7 +8,9 @@ Outcome: prototypes of screens for “My Discovery” page - main page, further 
 
 # Steps
 * Brainstorming
-What is the purpose of My Discovery?
+1. What is the purpose of My Discovery?
+
+***
 How to decide which people user has found
 How to show their profiles
 How many people to show in each screen
