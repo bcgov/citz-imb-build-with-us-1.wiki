@@ -7,7 +7,7 @@ To build “My Discovery” page of IMB Campus; how to show the people I have fo
 Outcome: prototypes of screens for “My Discovery” page - main page, further details of each person, etc
 
 # Steps
-1. Brainstorming
+1. Brainstorming _(paper, pen, post-its)_
   - What is the purpose of My Discovery?
   - How to decide which people user has found
   - How to show their profiles
@@ -20,12 +20,12 @@ Outcome: prototypes of screens for “My Discovery” page - main page, further 
 
   _Sharing_
 
-2. Wireframe Sketch
+2. Wireframe Sketch _(Component cards, paper, pen, post-its)_
   - Use component cards to try different layouts
   - Sketch layout and low-fi wireframes with paper and pen
 
   _Sharing_
 
-3. High Fidelity Prototype
-  - Design the final design on Figma
-    -- Designers demonstrate how to use Figma and design components
+3. High Fidelity Prototype _(Projector)
+  - Design the final design on Figma - Designers demonstrate how to use Figma and design components
+  - Create prototypes - Designers demonstrate how to connect each component and screens
