@@ -15,6 +15,15 @@ The project will be developing a RESTful API. In order for the frontend applicat
 
 ![image](https://user-images.githubusercontent.com/29988052/219727663-cace23a8-90ad-481b-8c5f-640db4638828.png)
 
+### Example API Endpoint
+``` js
+
+app.get("/animals", (req, res) => {
+   res.send(200).json(["Cat", "Dog", "Monkey"])
+})
+
+```
+
 # Frontend
 
 The IMB Campus application is using the [React JS](https://reactjs.org/) to develop the frontend pages and components used to produce functionality for users.
