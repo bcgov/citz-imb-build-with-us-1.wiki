@@ -13,7 +13,7 @@ The project will be developing a RESTful API. In order for the frontend applicat
 - PUT -> Update (crUd)
 - DELETE -> Delete (cruD)
 
-![REST diagram](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.seobility.net%2Fen%2Fwiki%2FREST_API&psig=AOvVaw0aLPg3W83IW3jWX0r3XHzD&ust=1676741500333000&source=images&cd=vfe&ved=0CA8QjRxqFwoTCNi7uP2Knf0CFQAAAAAdAAAAABAJ)
+![image](https://user-images.githubusercontent.com/29988052/219727663-cace23a8-90ad-481b-8c5f-640db4638828.png)
 
 # Frontend
 
