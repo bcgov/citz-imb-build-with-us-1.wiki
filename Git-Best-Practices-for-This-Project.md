@@ -1,4 +1,7 @@
 # Our Git Strategy
+
+For the purposes of this project, we use the [https://docs.github.com/en/get-started/quickstart/github-flow](Github Flow). You can find everything you need to help you with this strategy within the documentation that Github provides.
+
 ```mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'base' } }%%
     gitGraph
