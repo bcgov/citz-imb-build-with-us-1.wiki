@@ -11,9 +11,9 @@ In this matching game, you will be given a board of cards featuring people or po
 <!-- WHAT ARE THE STEPS NEEDED TO COMPLETE PAIR PALOOZA -->
 ### ![](https://img.shields.io/badge/what_are_the_steps_needed_to_complete_pair_palooza-coral?style=for-the-badge) 
 
-- Complete Board Endpoint –– [Backend] ExpressJS
-- Complete Game Endpoint –– [Backend] ExpressJS
-- Complete the Matching Game Logic –– [Frontend] JavaScript
+- Complete Board Endpoint － [Backend] ExpressJS
+- Complete Game Endpoint － [Backend] ExpressJS
+- Complete the Matching Game Logic － [Frontend] JavaScript
 
 ### Cases
 <!-- WHAT HAPPENS ON A SUCCESSFUL MATCH? -->
