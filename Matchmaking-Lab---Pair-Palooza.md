@@ -1,7 +1,7 @@
 <!-- WHAT DOES FINISHED LOOK LIKE ? -->
 ![](https://img.shields.io/badge/what_does_finished_look_like-coral?style=for-the-badge)
 
-In this matching game, you will be given a board of cards featuring people or points. Flip over two cards at a time and try to match two of the same person to add them to your My Discovery page. If you match two point cards, you will receive the points at the end of the completed board. The game will continue to load new boards until all people in your Discovery have been found.  
+In this matching game, you will be given a board of cards featuring people or points. Flip over two cards at a time and try to match two of the same person to add them to your 'My Discovery' page. If you match two point cards, you will receive the points at the end of the completed board. The game will continue to load new boards until all people in your Discovery have been found.  
 
 <!-- WHAT HAPPENS ON A SUCCESSFUL MATCH? -->
 ![](https://img.shields.io/badge/>>>_what_happens_on_a_successful_match-magenta?style=for-the-badge) 
