@@ -1,5 +1,7 @@
 ## Goals
 
+- Create a visual menu as designed [here](https://www.figma.com/file/uB39YWTCzz6HsVoBJjz7rC/BuildWithUs?node-id=722%3A1660&t=60UZnvPOt9BONuLR-0).
+
 - User can set a profile picture in profile/settings.
 - Profile pic is displayed in header.
 
