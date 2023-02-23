@@ -19,15 +19,21 @@ Use the following as starting code and modify it to look pretty.
 const ImageForm = () => {
   const [image, setImage] = useState({ preview: "", data: "" });
   const [status, setStatus] = useState("");
+  const { state: authState } = useAuthService();
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     let formData = new FormData();
     formData.append("file", image.data);
+
     const response = await fetch("http://localhost:5005/users/profile-pic", {
       method: "POST",
       body: formData,
+      headers: {
+        Authorization: `Bearer ${authState.accessToken}`,
+      },
     });
+
     if (response) setStatus(response.statusText);
   };
 
@@ -40,15 +46,17 @@ const ImageForm = () => {
   };
 
   return (
-    <div className="App">
-      <h1>Upload to server</h1>
-      {image.preview && <img src={image.preview} width="100" height="100" />}
-      <hr></hr>
+    <div>
       <form onSubmit={handleSubmit}>
-        <input type="file" name="file" onChange={handleFileChange}></input>
-        <Button type="submit">Submit</Button>
+        <label>
+          Choose an image:
+          <Input type="file" onChange={handleFileChange} />
+        </label>
+
+        <Button type="submit">Upload</Button>
       </form>
-      {status && <h4>{status}</h4>}
+      {status && <p>{status}</p>}
+      {image.preview && <img src={image.preview} alt="Preview" />}
     </div>
   );
 };
